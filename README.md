@@ -1,4 +1,4 @@
-![image](https://github.com/MT1998cyber/-/blob/master/image/Figure.png)
+![image](https://github.com/MT1998cyber/-/blob/master/Figure.png)
 # HabiLens, Habitat-based hematoma expansion model
 
 Upload an anonymized non-contrast head CT (`.nii.gz`). The tool
