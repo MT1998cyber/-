@@ -13,9 +13,9 @@ Everything runs on your own computer; nothing is uploaded anywhere.
 > **Research use only. This is not a medical device and must not be used for diagnosis or treatment decisions.** The result depends on an automatic segmentation that you must check, and the model was developed in a limited
 > number of centers.
 
-- Code: [GitHub URL] (this repository)
-- Model files (`assets/`): [Zenodo URL / DOI]
-- Paper: [citation]
+- Code: (https://github.com/MT1998cyber/HabiLens)
+- Model files (`assets/`): [Zenodo: https://zenodo.org/records/24546478?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjJkMTU1YTA2LWI0ODItNDdiZS04YTcxLTUyZWY1NmQwNWVjNiIsImRhdGEiOnt9LCJyYW5kb20iOiI0NjczYTFhZDQ0Y2M2MTUxZDdhNGNlMDg4ZjgyZDhhOSJ9.U0O89rfK6leW6X4TAMvQPi-Q_mm5Yj6U3fENtcI8PNssbP7oYb0OV-rL-1dZlSNpuvj3H3TzGkMcI9oSVxJ32Q]
+- Paper: [Non-contrast CT habitat features complement or replace visual signs for predicting hematoma expansion in intracerebral hemorrhage: multicenter external validation and reader study]
 
 ---
 
