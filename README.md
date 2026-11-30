@@ -195,5 +195,5 @@ compare them with `assets/SHA256SUMS`.
 
 ## 10. Citation and license
 
-If you use this tool, please cite [paper citation] and the archived release [Zenodo DOI]. nnU-Net, PyRadiomics and the
-other software have their own citation requirements; see their documentation. License: [license].
+If you use this tool, please cite [paper citation] and the archived release [Zenodo DOI: https://zenodo.org/records/24546478]. nnU-Net, PyRadiomics and the
+other software have their own citation requirements; see their documentation.
